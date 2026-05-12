@@ -1,1 +1,1 @@
-MySQL planta_manufactura + IoT sensors
+-- schema inicial
