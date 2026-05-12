@@ -4,7 +4,7 @@ from airflow.operators.python import PythonOperator
 import pandas as pd
 from sqlalchemy import create_engine
 
-MYSQL_CONN = "mysql+pymysql://iotuser:Duoc2026!@172.26.83.206:3306/planta_manufactura"
+MYSQL_CONN = "mysql+pymysql://iotuser:Duoc2026@172.26.83.206:3306/planta_manufactura"
 
 default_args = {
     "owner": "equipo3",
